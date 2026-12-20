@@ -1,1 +1,4 @@
+Student Assignment Tracker
 Main branch project information
+Assignment feature developed
+Merge conflict resolved successfully

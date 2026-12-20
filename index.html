@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Assignment Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Student Assignment Tracker</h1>
+        <p>Manage your college assignments efficiently</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Welcome, Student!</h2>
+            <p>Keep track of your assignments and deadlines.</p>
+        </section>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Assignments</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Overdue</h3>
+                <p id="overdueCount">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add Assignment Section -->
+        <section class="assignment-section">
+
+            <h2 id="formHeading">Add New Assignment</h2>
+
+            <form id="assignmentForm">
+
+                <div class="form-group">
+                    <label for="assignmentTitle">
+                        Assignment Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="assignmentTitle"
+                        placeholder="Enter assignment title"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Enter subject name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="deadline">Deadline</label>
+
+                    <input
+                        type="date"
+                        id="deadline"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="description">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Enter assignment details"
+                    ></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" id="submitButton">
+                        Add Assignment
+                    </button>
+
+                    <button
+                        type="button"
+                        id="cancelEditButton"
+                        class="cancel-button"
+                        hidden
+                    >
+                        Cancel Edit
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Assignment List -->
+        <section class="assignment-section">
+
+            <h2>My Assignments</h2>
+
+            <div class="search-filter">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search assignments..."
+                >
+
+                <select id="statusFilter">
+                    <option value="All">All Assignments</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                    <option value="Overdue">Overdue</option>
+                </select>
+
+            </div>
+
+            <div id="assignmentList">
+
+                <p class="empty-message">
+                    No assignments added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Student Assignment Tracker |
+            Mini Project using HTML, CSS and JavaScript
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
